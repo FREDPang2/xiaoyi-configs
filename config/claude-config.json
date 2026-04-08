@@ -1,0 +1,20 @@
+{
+  "model": "kimi/kimi-code",
+  "fallbackModels": ["minimax/MiniMax-M2.7-highspeed"],
+  "providers": {
+    "kimi": {
+      "baseUrl": "https://api.kimi.com/coding",
+      "apiKey": "sk-kimi-o5EGW4ylRMFuVdDYa3r6UxBwBPFoegzWxKv4svrjsV7bolyRADdXrbNqVjsuwYUx",
+      "api": "anthropic-messages"
+    },
+    "minimax": {
+      "baseUrl": "https://api.minimaxi.com/anthropic",
+      "apiKey": "sk-cp-IP7k8Y38aSLksx9QKZDZTPO9nR1_rjlnzuiok7Oy1Gss0BWbkaitqD2DH0ZTJ_99j0rsJ9Y80uqe15bg8gWXQI0EqFQdI_R4b5U2XrG-5PALXstS4EVETkw",
+      "api": "anthropic-messages"
+    }
+  },
+  "proxy": {
+    "http": "http://127.0.0.1:7897",
+    "https": "http://127.0.0.1:7897"
+  }
+}
