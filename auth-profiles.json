@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "profiles": {
+    "minimax:cn": {
+      "type": "api_key",
+      "provider": "minimax",
+      "key": "sk-cp-IP7k8Y38aSLksx9QKZDZTPO9nR1_rjlnzuiok7Oy1Gss0BWbkaitqD2DH0ZTJ_99j0rsJ9Y80uqe15bg8gWXQI0EqFQdI_R4b5U2XrG-5PALXstS4EVETkw"
+    }
+  },
+  "lastGood": {
+    "minimax": "minimax:cn"
+  },
+  "usageStats": {
+    "minimax:cn": {
+      "errorCount": 0,
+      "lastUsed": 1775647262673
+    }
+  }
+}
