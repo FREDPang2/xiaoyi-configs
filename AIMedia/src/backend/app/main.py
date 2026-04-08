@@ -6,7 +6,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from database import init_database
-from routers import projects, series, episodes, openclaw
+from app.routers import projects, series, episodes, openclaw
 
 # 初始化数据库
 init_database()
