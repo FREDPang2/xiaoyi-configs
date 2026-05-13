@@ -40,7 +40,7 @@
           "maxTokens": 131072
         }
       ],
-      "apiKey": "sk-cp-IP7k8Y38aSLksx9QKZDZTPO9nR1_rjlnzuiok7Oy1Gss0BWbkaitqD2DH0ZTJ_99j0rsJ9Y80uqe15bg8gWXQI0EqFQdI_R4b5U2XrG-5PALXstS4EVETkw"
+      "apiKey": "MINIMAX_CODE_PLAN_KEY"
     },
     "kimi": {
       "baseUrl": "https://api.kimi.com/coding",
@@ -65,6 +65,89 @@
             "cacheWrite": 0
           },
           "api": "anthropic-messages"
+        }
+      ]
+    },
+    "minimax-cn": {
+      "baseUrl": "https://api.minimaxi.com/anthropic",
+      "api": "anthropic-messages",
+      "authHeader": true,
+      "models": [
+        {
+          "id": "MiniMax-M2.7",
+          "name": "MiniMax M2.7",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cacheRead": 0.06,
+            "cacheWrite": 0.375
+          },
+          "contextWindow": 204800,
+          "maxTokens": 131072
+        },
+        {
+          "id": "MiniMax-M2.7-highspeed",
+          "name": "MiniMax M2.7 Highspeed",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0.6,
+            "output": 2.4,
+            "cacheRead": 0.06,
+            "cacheWrite": 0.375
+          },
+          "contextWindow": 204800,
+          "maxTokens": 131072
+        }
+      ],
+      "apiKey": "sk-cp-IP7k8Y38aSLksx9QKZDZTPO9nR1_rjlnzuiok7Oy1Gss0BWbkaitqD2DH0ZTJ_99j0rsJ9Y80uqe15bg8gWXQI0EqFQdI_R4b5U2XrG-5PALXstS4EVETkw"
+    },
+    "deepseek": {
+      "baseUrl": "https://api.deepseek.com",
+      "apiKey": "sk-69bf938af0094810be382566378c4598",
+      "api": "anthropic-messages",
+      "authHeader": true,
+      "models": [
+        {
+          "id": "deepseek-v4-pro",
+          "name": "DeepSeek V4 Pro",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1048576,
+          "maxTokens": 8192
+        },
+        {
+          "id": "deepseek-v4-flash",
+          "name": "DeepSeek V4 Flash",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1048576,
+          "maxTokens": 8192
         }
       ]
     }
