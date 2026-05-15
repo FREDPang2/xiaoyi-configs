@@ -20,7 +20,8 @@
             "cacheWrite": 0.375
           },
           "contextWindow": 204800,
-          "maxTokens": 131072
+          "maxTokens": 131072,
+          "api": "anthropic-messages"
         },
         {
           "id": "MiniMax-M2.7-highspeed",
@@ -37,19 +38,20 @@
             "cacheWrite": 0.375
           },
           "contextWindow": 204800,
-          "maxTokens": 131072
+          "maxTokens": 131072,
+          "api": "anthropic-messages"
         }
       ],
       "apiKey": "MINIMAX_CODE_PLAN_KEY"
     },
     "kimi": {
-      "baseUrl": "https://api.kimi.com/coding",
+      "baseUrl": "https://api.kimi.com/coding/v1",
       "apiKey": "sk-kimi-o5EGW4ylRMFuVdDYa3r6UxBwBPFoegzWxKv4svrjsV7bolyRADdXrbNqVjsuwYUx",
       "api": "anthropic-messages",
       "authHeader": true,
       "models": [
         {
-          "id": "kimi-code",
+          "id": "kimi-for-coding",
           "name": "Kimi Code (K2.5)",
           "reasoning": true,
           "input": [
@@ -88,7 +90,8 @@
             "cacheWrite": 0.375
           },
           "contextWindow": 204800,
-          "maxTokens": 131072
+          "maxTokens": 131072,
+          "api": "anthropic-messages"
         },
         {
           "id": "MiniMax-M2.7-highspeed",
@@ -105,7 +108,8 @@
             "cacheWrite": 0.375
           },
           "contextWindow": 204800,
-          "maxTokens": 131072
+          "maxTokens": 131072,
+          "api": "anthropic-messages"
         }
       ],
       "apiKey": "sk-cp-IP7k8Y38aSLksx9QKZDZTPO9nR1_rjlnzuiok7Oy1Gss0BWbkaitqD2DH0ZTJ_99j0rsJ9Y80uqe15bg8gWXQI0EqFQdI_R4b5U2XrG-5PALXstS4EVETkw"
@@ -131,7 +135,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 1048576,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "anthropic-messages"
         },
         {
           "id": "deepseek-v4-flash",
@@ -147,7 +152,8 @@
             "cacheWrite": 0
           },
           "contextWindow": 1048576,
-          "maxTokens": 8192
+          "maxTokens": 8192,
+          "api": "anthropic-messages"
         }
       ]
     }
